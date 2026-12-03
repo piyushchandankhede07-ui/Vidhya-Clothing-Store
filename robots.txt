@@ -1,0 +1,5 @@
+# PLACEHOLDER: Replace https://www.vidhyaclothingstore.example/ with your live domain URL
+User-agent: *
+Allow: /
+
+Sitemap: https://www.vidhyaclothingstore.example/sitemap.xml

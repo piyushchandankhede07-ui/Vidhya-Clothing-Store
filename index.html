@@ -4,25 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- EDIT: Update page title & meta description with your city and flagship offerings for local SEO -->
+  <!-- PLACEHOLDER: Update page title & meta description with your city and flagship offerings for local SEO -->
   <title>Vidhya Clothing Store | Ethnic &amp; Festive Boutique</title>
-  <meta name="description" content="Vidhya Clothing Store is an ethnic and festive clothing boutique offering handcrafted sarees, bridal lehengas, bespoke tailoring, and personal trousseau styling.">
+  <meta name="description" content="Vidhya Clothing Store is an ethnic and festive boutique offering handloom sarees, bridal lehengas, bespoke tailoring, and personal trousseau styling.">
   <meta name="keywords" content="Vidhya Clothing Store, ethnic wear boutique, festive clothing, bridal lehenga, handloom sarees, bespoke tailoring, trousseau styling">
   <meta name="author" content="Vidhya Clothing Store">
   <meta name="robots" content="index, follow">
-  <!-- EDIT: Replace with your live domain URL when deployed -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- PLACEHOLDER: Replace with your live domain URL when deployed -->
   <link rel="canonical" href="https://www.vidhyaclothingstore.example/">
 
   <!-- Open Graph / Social Sharing Metadata -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vidhya Clothing Store">
   <meta property="og:title" content="Vidhya Clothing Store | Ethnic &amp; Festive Boutique">
   <meta property="og:description" content="Handcrafted heritage textiles, festive silhouettes, and bespoke tailoring curated for modern celebrations.">
+  <!-- PLACEHOLDER: Replace with your live domain URL when deployed -->
   <meta property="og:url" content="https://www.vidhyaclothingstore.example/">
   <meta property="og:locale" content="en_US">
-  <!-- EDIT: Add your social preview image URL (1200x630 recommended) -->
+  <!-- PLACEHOLDER: Add your social preview image URL (1200x630 recommended) and change twitter:card to summary_large_image -->
   <!-- <meta property="og:image" content="https://www.vidhyaclothingstore.example/images/og-preview.jpg"> -->
 
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Vidhya Clothing Store | Ethnic &amp; Festive Boutique">
   <meta name="twitter:description" content="Handcrafted heritage textiles, festive silhouettes, and bespoke tailoring curated for modern celebrations.">
   <meta name="theme-color" content="#141417">
@@ -37,39 +40,15 @@
 
   <link rel="stylesheet" href="style.css">
 
-  <!-- Structured Data (JSON-LD) for Local SEO — EDIT placeholder details below -->
+  <!-- Structured Data (JSON-LD) for Local SEO -->
+  <!-- PLACEHOLDER: Update "url" with your live domain and add your verified telephone, email, address, and openingHoursSpecification before publishing -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ClothingStore",
       "name": "Vidhya Clothing Store",
-      "description": "Ethnic and festive boutique specializing in handloom sarees, bridal & festive attire, custom tailoring, and personal styling.",
-      "url": "https://www.vidhyaclothingstore.example/",
-      "telephone": "+1-555-019-2834",
-      "email": "hello@vidhyaclothingstore.example",
-      "priceRange": "$$-$$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "124 Heritage Walk, Suite 2B",
-        "addressLocality": "Your City",
-        "addressRegion": "State",
-        "postalCode": "10001",
-        "addressCountry": "US"
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          "opens": "10:30",
-          "closes": "19:30"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Sunday"],
-          "opens": "12:00",
-          "closes": "17:00"
-        }
-      ]
+      "description": "Ethnic and festive boutique specializing in handloom sarees, bridal and festive attire, custom tailoring, and personal styling.",
+      "url": "https://www.vidhyaclothingstore.example/"
     }
   </script>
 </head>
@@ -405,10 +384,10 @@
           </article>
         </div>
 
-        <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Choose a testimonial">
-          <button class="dot is-active" type="button" role="tab" aria-selected="true" aria-label="Testimonial 1" data-index="0"></button>
-          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 2" data-index="1"></button>
-          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 3" data-index="2"></button>
+        <div class="testimonial-dots" id="testimonial-dots" role="group" aria-label="Choose a testimonial">
+          <button class="dot is-active" type="button" aria-pressed="true" aria-label="Testimonial 1" data-index="0"></button>
+          <button class="dot" type="button" aria-pressed="false" aria-label="Testimonial 2" data-index="1"></button>
+          <button class="dot" type="button" aria-pressed="false" aria-label="Testimonial 3" data-index="2"></button>
         </div>
       </div>
     </section>
@@ -423,47 +402,59 @@
             Reserve a private styling appointment, ask about garment availability, or discuss custom festive orders with our team.
           </p>
 
-          <!-- EDIT: Replace all contact placeholders below with your real store details -->
+          <!-- PLACEHOLDER: Configure contact details in STORE_CONFIG (script.js) and replace address/hours placeholders below -->
           <ul class="contact-details">
             <li>
               <span class="detail-label">Boutique Address</span>
-              <span class="detail-value">[124 Heritage Walk, Suite 2B, Your City, State 10001]</span>
+              <address class="detail-value">[PLACEHOLDER: Street Address, City, State, Postal Code]</address>
             </li>
             <li>
-              <span class="detail-label">Phone &amp; WhatsApp</span>
-              <a class="detail-link" href="tel:+15550192834">[+1 (555) 019-2834]</a>
+              <span class="detail-label">Phone</span>
+              <a class="detail-link" id="contact-phone-link" href="#contact">[PLACEHOLDER: Configure Store Phone in script.js]</a>
+            </li>
+            <li>
+              <span class="detail-label">WhatsApp Enquiries</span>
+              <a class="detail-link" id="whatsapp-direct-link" href="#contact" rel="noopener noreferrer">Send WhatsApp Enquiry &rarr;</a>
             </li>
             <li>
               <span class="detail-label">Email</span>
-              <a class="detail-link" href="mailto:hello@vidhyaclothingstore.example">[hello@vidhyaclothingstore.example]</a>
+              <a class="detail-link" id="contact-email-link" href="mailto:?subject=Boutique%20Enquiry%20-%20Vidhya%20Clothing%20Store">[PLACEHOLDER: Configure Store Email in script.js]</a>
             </li>
             <li>
               <span class="detail-label">Boutique Hours</span>
-              <span class="detail-value">Tue&ndash;Sat: [10:30 AM &ndash; 7:30 PM] &bull; Sun: [12:00 PM &ndash; 5:00 PM] &bull; Mon: By Appointment</span>
+              <span class="detail-value">[PLACEHOLDER: Opening Days &amp; Hours]</span>
             </li>
           </ul>
+          <p class="channel-status" id="contact-channel-status" role="status" aria-live="polite"></p>
         </div>
 
         <div class="contact-form-wrap" data-reveal>
-          <!-- EDIT: To receive live submissions without a backend, set action="https://formspree.io/f/your-id" method="POST" or use Netlify Forms -->
-          <form class="contact-form" id="contact-form" novalidate>
+          <!-- PLACEHOLDER: Connect Formspree or Netlify Forms in STORE_CONFIG (script.js) before going live -->
+          <form class="contact-form" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="_gotcha" novalidate>
+            <input type="hidden" name="form-name" value="contact">
+            <div class="hp-field" aria-hidden="true">
+              <label for="website-hp">Leave this field empty</label>
+              <input id="website-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
             <div class="form-row">
               <div class="form-field">
                 <label for="name">Full Name <span aria-hidden="true">*</span></label>
-                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
-                <p class="field-error" id="name-error" role="alert"></p>
+                <input id="name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your name" aria-describedby="name-error" required>
+                <p class="field-error" id="name-error" aria-live="polite"></p>
               </div>
               <div class="form-field">
                 <label for="email">Email Address <span aria-hidden="true">*</span></label>
-                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-                <p class="field-error" id="email-error" role="alert"></p>
+                <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" aria-describedby="email-error" required>
+                <p class="field-error" id="email-error" aria-live="polite"></p>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-field">
                 <label for="phone">Phone (Optional)</label>
-                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 (555) 000-0000">
+                <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="25" placeholder="Your phone number" aria-describedby="phone-error">
+                <p class="field-error" id="phone-error" aria-live="polite"></p>
               </div>
               <div class="form-field">
                 <label for="service">Service of Interest</label>
@@ -479,12 +470,18 @@
 
             <div class="form-field">
               <label for="message">Occasion &amp; Message <span aria-hidden="true">*</span></label>
-              <textarea id="message" name="message" rows="4" placeholder="Tell us about your upcoming celebration, preferred dates, or garments you are looking for..." required></textarea>
-              <p class="field-error" id="message-error" role="alert"></p>
+              <textarea id="message" name="message" rows="4" maxlength="2000" placeholder="Tell us about your upcoming celebration, preferred dates, or garments you are looking for..." aria-describedby="message-error" required></textarea>
+              <p class="field-error" id="message-error" aria-live="polite"></p>
             </div>
 
-            <button class="btn btn-primary btn-full" type="submit">Request Appointment</button>
+            <div class="form-actions">
+              <button class="btn btn-primary btn-full" id="contact-submit-btn" type="submit">Request Appointment</button>
+              <button class="btn btn-outline btn-full" id="whatsapp-form-btn" type="button">Send Enquiry via WhatsApp</button>
+            </div>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <noscript>
+              <p class="form-status is-error">JavaScript is disabled in your browser. Please enable JavaScript for interactive form validation and WhatsApp enquiries, or use the email contact link.</p>
+            </noscript>
           </form>
         </div>
       </div>
@@ -512,6 +509,8 @@
         <a href="#about">About</a>
         <a href="#testimonials">Testimonials</a>
         <a href="#contact">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
       </nav>
 
       <div class="footer-meta">
