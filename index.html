@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDIT: Update page title & meta description with your city and flagship offerings for local SEO -->
+  <title>Vidhya Clothing Store | Ethnic &amp; Festive Boutique</title>
+  <meta name="description" content="Vidhya Clothing Store is an ethnic and festive clothing boutique offering handcrafted sarees, bridal lehengas, bespoke tailoring, and personal trousseau styling.">
+  <meta name="keywords" content="Vidhya Clothing Store, ethnic wear boutique, festive clothing, bridal lehenga, handloom sarees, bespoke tailoring, trousseau styling">
+  <meta name="author" content="Vidhya Clothing Store">
+  <meta name="robots" content="index, follow">
+  <!-- EDIT: Replace with your live domain URL when deployed -->
+  <link rel="canonical" href="https://www.vidhyaclothingstore.example/">
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vidhya Clothing Store | Ethnic &amp; Festive Boutique">
+  <meta property="og:description" content="Handcrafted heritage textiles, festive silhouettes, and bespoke tailoring curated for modern celebrations.">
+  <meta property="og:url" content="https://www.vidhyaclothingstore.example/">
+  <meta property="og:locale" content="en_US">
+  <!-- EDIT: Add your social preview image URL (1200x630 recommended) -->
+  <!-- <meta property="og:image" content="https://www.vidhyaclothingstore.example/images/og-preview.jpg"> -->
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vidhya Clothing Store | Ethnic &amp; Festive Boutique">
+  <meta name="twitter:description" content="Handcrafted heritage textiles, festive silhouettes, and bespoke tailoring curated for modern celebrations.">
+  <meta name="theme-color" content="#141417">
+
+  <!-- Lightweight inline SVG favicon (no external request needed) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141417'/%3E%3Crect x='5' y='5' width='54' height='54' rx='9' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='32' fill='%23d4af37'%3EV%3C/text%3E%3C/svg%3E">
+
+  <!-- Optional Google Fonts with instant system fallback and swap for fast rendering -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (JSON-LD) for Local SEO — EDIT placeholder details below -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ClothingStore",
+      "name": "Vidhya Clothing Store",
+      "description": "Ethnic and festive boutique specializing in handloom sarees, bridal & festive attire, custom tailoring, and personal styling.",
+      "url": "https://www.vidhyaclothingstore.example/",
+      "telephone": "+1-555-019-2834",
+      "email": "hello@vidhyaclothingstore.example",
+      "priceRange": "$$-$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "124 Heritage Walk, Suite 2B",
+        "addressLocality": "Your City",
+        "addressRegion": "State",
+        "postalCode": "10001",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "10:30",
+          "closes": "19:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday"],
+          "opens": "12:00",
+          "closes": "17:00"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Vidhya Clothing Store home">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span class="brand-text">
+          <span class="brand-name">Vidhya</span>
+          <span class="brand-tagline">Clothing Store</span>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="#contact">Book Styling</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <!-- EDIT: Replace eyebrow text with your boutique location or heritage year -->
+          <p class="eyebrow">Ethnic &amp; Festive Boutique &middot; Est. [20XX]</p>
+          <h1 class="hero-title" id="hero-title">
+            Timeless Heritage, Tailored for <em>Modern Celebrations</em>
+          </h1>
+          <!-- EDIT: Customize your main boutique pitch -->
+          <p class="hero-subtitle">
+            Discover curated handloom sarees, artisanal lehengas, and refined festive ensembles at Vidhya Clothing Store. Every silhouette is thoughtfully finished with bespoke tailoring and personal styling.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#contact">Book a Styling Session</a>
+            <a class="btn btn-outline btn-lg" href="#services">Explore Services</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Boutique highlights">
+            <li>
+              <span class="highlight-value">100%</span>
+              <span class="highlight-label">Artisanal &amp; Handloom Weaves</span>
+            </li>
+            <li>
+              <span class="highlight-value">Bespoke</span>
+              <span class="highlight-label">Custom Fit &amp; Alterations</span>
+            </li>
+            <li>
+              <span class="highlight-value">1-on-1</span>
+              <span class="highlight-label">Private Bridal &amp; Festive Styling</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <!-- EDIT: Replace this decorative editorial showcase with an <img> of your flagship outfit when ready -->
+          <div class="editorial-frame">
+            <div class="editorial-arch">
+              <svg class="motifs-svg" viewBox="0 0 360 440" role="img" aria-label="Decorative gold motif framing Vidhya festive collection placeholder">
+                <defs>
+                  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f0d78c" />
+                    <stop offset="50%" stop-color="#d4af37" />
+                    <stop offset="100%" stop-color="#9e7a1e" />
+                  </linearGradient>
+                  <pattern id="zariWeave" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M12 0 L24 12 L12 24 L0 12 Z" fill="none" stroke="rgba(212,175,55,0.14)" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <rect width="360" height="440" fill="url(#zariWeave)" />
+                <path d="M36 416 L36 168 C36 78 104 28 180 28 C256 28 324 78 324 168 L324 416 Z" fill="rgba(20,20,23,0.72)" stroke="url(#goldGrad)" stroke-width="1.5" />
+                <path d="M52 402 L52 172 C52 94 112 46 180 46 C248 46 308 94 308 172 L308 402 Z" fill="none" stroke="rgba(212,175,55,0.35)" stroke-width="1" stroke-dasharray="4 4" />
+                <!-- Ornamental Lotus / Paisley Emblem -->
+                <g transform="translate(180 184)" fill="none" stroke="url(#goldGrad)" stroke-width="1.5">
+                  <path d="M0 -56 C22 -28 24 8 0 34 C-24 8 -22 -28 0 -56 Z" />
+                  <path d="M0 -42 C40 -26 48 12 16 34 C12 8 10 -18 0 -42 Z" opacity="0.85" />
+                  <path d="M0 -42 C-40 -26 -48 12 -16 34 C-12 8 -10 -18 0 -42 Z" opacity="0.85" />
+                  <path d="M-46 14 C-24 22 -12 36 0 50 C12 36 24 22 46 14" opacity="0.7" />
+                  <circle cx="0" cy="-10" r="5" fill="#d4af37" />
+                </g>
+                <text x="180" y="294" text-anchor="middle" fill="#f5f0e6" font-family="Cormorant Garamond, Georgia, serif" font-size="24" letter-spacing="2">THE FESTIVE EDIT</text>
+                <text x="180" y="324" text-anchor="middle" fill="#c7bfb2" font-family="Plus Jakarta Sans, sans-serif" font-size="11" letter-spacing="3">[SEASONAL COLLECTION]</text>
+                <line x1="120" y1="346" x2="240" y2="346" stroke="url(#goldGrad)" stroke-width="1" opacity="0.6" />
+                <text x="180" y="372" text-anchor="middle" fill="#d4af37" font-family="Plus Jakarta Sans, sans-serif" font-size="11" letter-spacing="1.5">REPLACE WITH HERO PHOTO</text>
+              </svg>
+            </div>
+            <div class="editorial-caption">
+              <span class="caption-badge">Featured Capsule</span>
+              <p class="caption-title">[Zari &amp; Silk Festive Collection — 20XX]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">Curated Craft &amp; Care</p>
+          <h2 class="section-title" id="services-title">Boutique Services</h2>
+          <p class="section-intro">
+            From heirloom bridal trousseau curation to precision custom tailoring, every service is designed around your celebration calendar and personal style.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.5 5 5.5.8-4 3.9.9 5.5L12 14.6 7.1 17.2l.9-5.5-4-3.9L9.5 7z" />
+              </svg>
+            </div>
+            <h3 class="service-title">Festive &amp; Bridal Collections</h3>
+            <!-- EDIT: Replace placeholder description with your core garment categories -->
+            <p class="service-desc">
+              Handpicked silk sarees, embroidered lehengas, anarkali suits, and coordinated festive menswear sourced from master weavers and ateliers.
+            </p>
+            <ul class="service-meta">
+              <li>Ready-to-wear &amp; made-to-order</li>
+              <li>[Price tier placeholder: From $XXX]</li>
+            </ul>
+            <a class="service-link" href="#contact" data-service="Festive & Bridal Collections">Inquire about collection &rarr;</a>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3" />
+                <circle cx="6" cy="18" r="3" />
+                <line x1="20" y1="4" x2="8.12" y2="15.88" />
+                <line x1="14.47" y1="14.48" x2="20" y2="20" />
+                <line x1="8.12" y1="8.12" x2="12" y2="12" />
+              </svg>
+            </div>
+            <h3 class="service-title">Bespoke Tailoring &amp; Fit</h3>
+            <p class="service-desc">
+              In-house master tailors craft custom-fitted blouses, structured kurtas, and delicate hemline alterations so every drape moves effortlessly.
+            </p>
+            <ul class="service-meta">
+              <li>Personal measurements &amp; trials</li>
+              <li>[Turnaround: X–Y business days]</li>
+            </ul>
+            <a class="service-link" href="#contact" data-service="Bespoke Tailoring & Fit">Schedule fitting &rarr;</a>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+              </svg>
+            </div>
+            <h3 class="service-title">Personal Trousseau Styling</h3>
+            <p class="service-desc">
+              Private in-boutique or virtual consultations to coordinate wedding outfits, family color palettes, dupattas, and statement finishing touches.
+            </p>
+            <ul class="service-meta">
+              <li>Private lounge appointments</li>
+              <li>[Available in-store &amp; video]</li>
+            </ul>
+            <a class="service-link" href="#contact" data-service="Personal Trousseau Styling">Book consultation &rarr;</a>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18" />
+                <path d="M5 9c3.5 0 3.5-4 7-4s3.5 4 7 4" />
+                <path d="M5 15c3.5 0 3.5 4 7 4s3.5-4 7-4" />
+              </svg>
+            </div>
+            <h3 class="service-title">Custom Dyeing &amp; Embroidery</h3>
+            <p class="service-desc">
+              Bespoke color matching, zari border additions, and hand-embellished motifs to refresh treasured family textiles or personalize new ensembles.
+            </p>
+            <ul class="service-meta">
+              <li>Zardozi, gota &amp; mirror work</li>
+              <li>[Custom swatch approval]</li>
+            </ul>
+            <a class="service-link" href="#contact" data-service="Custom Dyeing & Embroidery">Request custom work &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section section-alt about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <!-- EDIT: Replace placeholder SVG panel with a boutique interior or founder portrait <img> -->
+          <div class="about-card">
+            <div class="about-pattern" aria-hidden="true">
+              <svg viewBox="0 0 320 260" fill="none">
+                <rect x="12" y="12" width="296" height="236" rx="10" stroke="rgba(212,175,55,0.4)" stroke-width="1" />
+                <circle cx="160" cy="112" r="56" stroke="rgba(212,175,55,0.55)" stroke-width="1.2" />
+                <circle cx="160" cy="112" r="40" stroke="rgba(212,175,55,0.28)" stroke-width="1" stroke-dasharray="3 4" />
+                <path d="M160 66 L172 112 L160 158 L148 112 Z" stroke="#d4af37" stroke-width="1.2" />
+                <path d="M114 112 L160 100 L206 112 L160 124 Z" stroke="#d4af37" stroke-width="1.2" />
+                <text x="160" y="204" text-anchor="middle" fill="#f5f0e6" font-family="Cormorant Garamond, Georgia, serif" font-size="20" letter-spacing="1.5">VIDHYA ATELIER</text>
+                <text x="160" y="226" text-anchor="middle" fill="#b7afa3" font-family="Plus Jakarta Sans, sans-serif" font-size="11" letter-spacing="2">BOUTIQUE IMAGE PLACEHOLDER</text>
+              </svg>
+            </div>
+            <blockquote class="about-quote">
+              &ldquo;[Insert founder quote here — e.g., Every weave carries a story; our craft ensures it fits yours.]&rdquo;
+              <cite>&mdash; [Founder Name], Founder &amp; Creative Director</cite>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="about-content" data-reveal>
+          <p class="eyebrow">Our Story</p>
+          <h2 class="section-title" id="about-title">Rooted in Craft, Styled for Today</h2>
+          <!-- EDIT: Replace these paragraphs with Vidhya Clothing Store's real history & values -->
+          <p class="about-text">
+            Founded in [Year] in [City], <strong>Vidhya Clothing Store</strong> began with a simple promise: to bring authentic regional craftsmanship and contemporary elegance together under one welcoming roof.
+          </p>
+          <p class="about-text">
+            We partner directly with artisan clusters and independent textile houses to curate limited-run festive wear, breathable silk blends, and heirloom bridal pieces—each finished to your exact measurements in our boutique studio.
+          </p>
+
+          <dl class="about-pillars">
+            <div class="pillar">
+              <dt>Direct Artisan Partnerships</dt>
+              <dd>[Describe how you source handloom silks, Banarasi weaves, or block prints.]</dd>
+            </div>
+            <div class="pillar">
+              <dt>Precision Studio Tailoring</dt>
+              <dd>[Highlight your fitting process, lining quality, and garment longevity.]</dd>
+            </div>
+            <div class="pillar">
+              <dt>Warm, Unhurried Hospitality</dt>
+              <dd>[Mention private appointments, family group fittings, or worldwide shipping.]</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header section-header-row" data-reveal>
+          <div>
+            <p class="eyebrow">Client Stories</p>
+            <h2 class="section-title" id="testimonials-title">Worn &amp; Cherished</h2>
+            <p class="section-intro">
+              Reflections from brides, families, and festive patrons who trusted us with their milestone moments.
+            </p>
+          </div>
+          <div class="testimonial-controls" aria-label="Testimonial slider controls">
+            <button class="icon-btn" id="prev-testimonial" type="button" aria-label="Previous testimonial">
+              <span aria-hidden="true">&larr;</span>
+            </button>
+            <button class="icon-btn" id="next-testimonial" type="button" aria-label="Next testimonial">
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonials-track" id="testimonials-track" role="region" aria-roledescription="carousel" aria-label="Customer testimonials">
+          <!-- EDIT: Replace placeholder quotes, names, and occasions with real customer reviews -->
+          <article class="testimonial-card is-active" data-reveal>
+            <div class="stars" aria-label="Rated 5 out of 5 stars">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              &ldquo;[Placeholder review: Finding my wedding sangeet lehenga at Vidhya Clothing Store was effortless. The gold zari detailing and custom blouse fit made me feel radiant all evening.]&rdquo;
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">A</span>
+              <div>
+                <p class="author-name">[Ananya R.]</p>
+                <p class="author-occasion">Bridal Trousseau Client</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" data-reveal>
+            <div class="stars" aria-label="Rated 5 out of 5 stars">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              &ldquo;[Placeholder review: Their styling team coordinated outfits for our entire family in one afternoon. The fabrics were lightweight, rich in color, and delivered ahead of schedule.]&rdquo;
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">M</span>
+              <div>
+                <p class="author-name">[Meera &amp; Dev K.]</p>
+                <p class="author-occasion">Festive Family Edit</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" data-reveal>
+            <div class="stars" aria-label="Rated 5 out of 5 stars">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              &ldquo;[Placeholder review: I brought in a vintage silk saree for custom restoration and a tailored blouse. The craftsmanship and attention to every seam were unmatched.]&rdquo;
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">P</span>
+              <div>
+                <p class="author-name">[Priya S.]</p>
+                <p class="author-occasion">Bespoke Tailoring Patron</p>
+              </div>
+            </footer>
+          </article>
+        </div>
+
+        <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Choose a testimonial">
+          <button class="dot is-active" type="button" role="tab" aria-selected="true" aria-label="Testimonial 1" data-index="0"></button>
+          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 2" data-index="1"></button>
+          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 3" data-index="2"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section section-alt contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info" data-reveal>
+          <p class="eyebrow">Visit or Write to Us</p>
+          <h2 class="section-title" id="contact-title">Plan Your Boutique Visit</h2>
+          <p class="section-intro">
+            Reserve a private styling appointment, ask about garment availability, or discuss custom festive orders with our team.
+          </p>
+
+          <!-- EDIT: Replace all contact placeholders below with your real store details -->
+          <ul class="contact-details">
+            <li>
+              <span class="detail-label">Boutique Address</span>
+              <span class="detail-value">[124 Heritage Walk, Suite 2B, Your City, State 10001]</span>
+            </li>
+            <li>
+              <span class="detail-label">Phone &amp; WhatsApp</span>
+              <a class="detail-link" href="tel:+15550192834">[+1 (555) 019-2834]</a>
+            </li>
+            <li>
+              <span class="detail-label">Email</span>
+              <a class="detail-link" href="mailto:hello@vidhyaclothingstore.example">[hello@vidhyaclothingstore.example]</a>
+            </li>
+            <li>
+              <span class="detail-label">Boutique Hours</span>
+              <span class="detail-value">Tue&ndash;Sat: [10:30 AM &ndash; 7:30 PM] &bull; Sun: [12:00 PM &ndash; 5:00 PM] &bull; Mon: By Appointment</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-wrap" data-reveal>
+          <!-- EDIT: To receive live submissions without a backend, set action="https://formspree.io/f/your-id" method="POST" or use Netlify Forms -->
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Full Name <span aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+                <p class="field-error" id="name-error" role="alert"></p>
+              </div>
+              <div class="form-field">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                <p class="field-error" id="email-error" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="phone">Phone (Optional)</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 (555) 000-0000">
+              </div>
+              <div class="form-field">
+                <label for="service">Service of Interest</label>
+                <select id="service" name="service">
+                  <option value="Festive & Bridal Collections">Festive &amp; Bridal Collections</option>
+                  <option value="Bespoke Tailoring & Fit">Bespoke Tailoring &amp; Fit</option>
+                  <option value="Personal Trousseau Styling">Personal Trousseau Styling</option>
+                  <option value="Custom Dyeing & Embroidery">Custom Dyeing &amp; Embroidery</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Occasion &amp; Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your upcoming celebration, preferred dates, or garments you are looking for..." required></textarea>
+              <p class="field-error" id="message-error" role="alert"></p>
+            </div>
+
+            <button class="btn btn-primary btn-full" type="submit">Request Appointment</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#hero">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span class="brand-text">
+            <span class="brand-name">Vidhya</span>
+            <span class="brand-tagline">Clothing Store</span>
+          </span>
+        </a>
+        <p class="footer-note">
+          Ethnic &amp; festive couture crafted for modern celebrations.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>&copy; <span id="current-year">2026</span> Vidhya Clothing Store. All rights reserved.</p>
+        <a class="back-to-top" href="#hero">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
