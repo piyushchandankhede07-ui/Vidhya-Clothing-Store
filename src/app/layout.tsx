@@ -23,7 +23,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: `${SITE_CONFIG.name} | Ethnic & Festive Boutique`,
+    default: `${SITE_CONFIG.name} | ${SITE_CONFIG.positioning}`,
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description: SITE_CONFIG.description,
@@ -40,17 +40,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_CONFIG.name,
-    title: `${SITE_CONFIG.name} | Ethnic & Festive Boutique`,
-    description:
-      "Handcrafted heritage textiles, festive silhouettes, and bespoke tailoring curated for modern celebrations.",
+    title: `${SITE_CONFIG.name} | ${SITE_CONFIG.positioning}`,
+    description: SITE_CONFIG.description,
     url: SITE_CONFIG.url,
     locale: SITE_CONFIG.locale,
   },
   twitter: {
     card: "summary",
-    title: `${SITE_CONFIG.name} | Ethnic & Festive Boutique`,
-    description:
-      "Handcrafted heritage textiles, festive silhouettes, and bespoke tailoring curated for modern celebrations.",
+    title: `${SITE_CONFIG.name} | ${SITE_CONFIG.positioning}`,
+    description: SITE_CONFIG.description,
   },
   icons: {
     icon: [

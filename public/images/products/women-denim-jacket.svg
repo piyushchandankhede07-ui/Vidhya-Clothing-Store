@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#35353d" />
+      <stop offset="100%" stop-color="#19191e" />
+    </radialGradient>
+    <linearGradient id="denim" x1="180" y1="200" x2="620" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4e6a8f" />
+      <stop offset="55%" stop-color="#385070" />
+      <stop offset="100%" stop-color="#273a54" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <ellipse cx="400" cy="805" rx="220" ry="24" fill="#0d0d10" opacity="0.55" />
+  <path d="M322 220 L400 245 L478 220 L585 270 L660 620 L580 645 L536 420 L526 740 H274 L264 420 L220 645 L140 620 L215 270 Z" fill="url(#denim)" stroke="#7090ba" stroke-width="2" />
+  <path d="M322 220 L358 292 L400 245 L442 292 L478 220" fill="#2c415e" stroke="#85a6cf" stroke-width="2" />
+  <line x1="400" y1="245" x2="400" y2="740" stroke="#223247" stroke-width="2" />
+  <rect x="292" y="345" width="76" height="82" rx="4" fill="#324966" stroke="#85a6cf" stroke-width="1.5" stroke-dasharray="5 3" />
+  <rect x="432" y="345" width="76" height="82" rx="4" fill="#324966" stroke="#85a6cf" stroke-width="1.5" stroke-dasharray="5 3" />
+  <circle cx="400" cy="308" r="5" fill="#d4af37" />
+  <circle cx="400" cy="410" r="5" fill="#d4af37" />
+  <circle cx="400" cy="512" r="5" fill="#d4af37" />
+  <circle cx="400" cy="614" r="5" fill="#d4af37" />
+</svg>

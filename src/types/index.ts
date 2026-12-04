@@ -1,3 +1,5 @@
+export type { CollectionHighlight, Gender, Product } from "./product";
+
 export interface NavItem {
   label: string;
   href: string;
@@ -8,22 +10,17 @@ export interface SiteContactConfig {
   email: string;
   phone: string;
   whatsappNumber: string;
+  address: string;
 }
 
 export interface SiteConfig {
   name: string;
   shortName: string;
   tagline: string;
+  positioning: string;
   description: string;
   url: string;
   locale: string;
   keywords: string[];
   contact: SiteContactConfig;
-}
-
-export interface ServiceOverview {
-  id: string;
-  title: string;
-  description: string;
-  highlights: string[];
 }

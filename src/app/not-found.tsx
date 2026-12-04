@@ -25,7 +25,7 @@ export default function NotFoundPage() {
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <ButtonLink href="/">Back to Home</ButtonLink>
-            <ButtonLink href="/#contact" variant="outline">
+            <ButtonLink href="/contact" variant="outline">
               Contact Us
             </ButtonLink>
           </div>

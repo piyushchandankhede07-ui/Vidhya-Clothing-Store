@@ -14,10 +14,10 @@ export function createPageMetadata({
   path = "/",
   noIndex = false,
 }: CreateMetadataOptions = {}): Metadata {
-  const resolvedTitle = title ?? `${SITE_CONFIG.name} | Ethnic & Festive Boutique`;
+  const resolvedTitle = title ?? `${SITE_CONFIG.name} | ${SITE_CONFIG.positioning}`;
   const openGraphTitle = title
     ? `${title} | ${SITE_CONFIG.name}`
-    : `${SITE_CONFIG.name} | Ethnic & Festive Boutique`;
+    : `${SITE_CONFIG.name} | ${SITE_CONFIG.positioning}`;
   const resolvedDescription = description ?? SITE_CONFIG.description;
   const canonicalUrl = new URL(path, SITE_CONFIG.url).toString();
 

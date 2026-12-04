@@ -20,4 +20,5 @@ export const env = {
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "",
   contactPhone: process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "",
+  storeAddress: process.env.NEXT_PUBLIC_STORE_ADDRESS?.trim() || "",
 } as const;
