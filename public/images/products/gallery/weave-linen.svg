@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="68%">
+      <stop offset="0%" stop-color="#333238" />
+      <stop offset="100%" stop-color="#16161b" />
+    </radialGradient>
+    <pattern id="linenSlub" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 7 H28 M4 21 H24" stroke="#e4dccf" stroke-width="1" opacity="0.22" />
+      <path d="M9 0 V28 M22 3 V25" stroke="#d4af37" stroke-width="0.9" opacity="0.2" />
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <rect x="80" y="140" width="640" height="640" rx="28" fill="#222127" stroke="#d4af37" stroke-opacity="0.35" stroke-width="2" />
+  <rect x="110" y="170" width="580" height="580" rx="18" fill="url(#linenSlub)" stroke="#f5f0e6" stroke-opacity="0.12" />
+  <circle cx="400" cy="460" r="150" fill="#18191f" fill-opacity="0.72" stroke="#d4af37" stroke-opacity="0.55" stroke-width="2" />
+  <text x="400" y="452" text-anchor="middle" fill="#ebd07a" font-family="Georgia, serif" font-size="30" letter-spacing="2">AIRY LINEN BLEND</text>
+  <text x="400" y="492" text-anchor="middle" fill="#c5bdb1" font-family="sans-serif" font-size="16" letter-spacing="3">NATURAL SLUB TEXTURE</text>
+  <text x="400" y="860" text-anchor="middle" fill="#9e968a" font-family="sans-serif" font-size="18" letter-spacing="2">LIGHTWEIGHT ALL-WEATHER DRAPE</text>
+</svg>

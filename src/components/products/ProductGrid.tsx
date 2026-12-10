@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import type { Product } from "@/types";
 import { ProductCard } from "./ProductCard";
@@ -5,6 +6,7 @@ import { ProductCard } from "./ProductCard";
 interface ProductGridProps {
   products: Product[];
   columns?: 2 | 3 | 4;
+  emptyState?: ReactNode;
   className?: string;
 }
 
@@ -17,13 +19,16 @@ const COLUMN_CLASSES: Record<2 | 3 | 4, string> = {
 export function ProductGrid({
   products,
   columns = 3,
+  emptyState,
   className,
 }: ProductGridProps) {
   if (products.length === 0) {
     return (
-      <div className="rounded-xl border border-ivory/10 bg-surface p-8 text-center text-sm text-ivory-secondary">
-        No products match the selected category right now.
-      </div>
+      emptyState ?? (
+        <div className="rounded-xl border border-ivory/10 bg-surface p-8 text-center text-sm text-ivory-secondary">
+          No products match the selected criteria right now.
+        </div>
+      )
     );
   }
 

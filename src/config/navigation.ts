@@ -11,6 +11,7 @@ export const PRIMARY_NAV_ITEMS: NavItem[] = [
 export const FOOTER_SHOP_LINKS: NavItem[] = [
   { label: "Men's Collection", href: "/men" },
   { label: "Women's Collection", href: "/women" },
+  { label: "Search All Products", href: "/search" },
   { label: "New Arrivals", href: "/#new-arrivals" },
   { label: "Featured Picks", href: "/#featured-products" },
 ];

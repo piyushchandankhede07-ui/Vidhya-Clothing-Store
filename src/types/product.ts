@@ -1,5 +1,16 @@
 export type Gender = "men" | "women";
 
+export interface ProductImage {
+  src: string;
+  alt: string;
+  label: string;
+}
+
+export interface ProductColor {
+  name: string;
+  hex: string;
+}
+
 export interface Product {
   id: string;
   name: string;
@@ -7,7 +18,14 @@ export interface Product {
   category: string;
   gender: Gender;
   image: string;
+  images: ProductImage[];
   description: string;
+  sizes: string[];
+  colors: ProductColor[];
+  fabric: string;
+  fit: string;
+  care: string;
+  releaseOrder: number;
   isNewArrival?: boolean;
   isFeatured?: boolean;
 }

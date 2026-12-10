@@ -1,4 +1,10 @@
-export type { CollectionHighlight, Gender, Product } from "./product";
+export type {
+  CollectionHighlight,
+  Gender,
+  Product,
+  ProductColor,
+  ProductImage,
+} from "./product";
 
 export interface NavItem {
   label: string;

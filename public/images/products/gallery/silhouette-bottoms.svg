@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="68%">
+      <stop offset="0%" stop-color="#34333b" />
+      <stop offset="100%" stop-color="#15151a" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <rect x="96" y="120" width="608" height="680" rx="24" fill="#1d1e24" stroke="#d4af37" stroke-opacity="0.3" stroke-width="2" />
+  <path d="M275 210 H525 L560 730 H425 L400 410 L375 730 H240 Z" fill="none" stroke="#d4af37" stroke-width="2.5" stroke-dasharray="10 6" />
+  <line x1="275" y1="252" x2="525" y2="252" stroke="#f5f0e6" stroke-opacity="0.3" stroke-width="1.5" />
+  <text x="400" y="772" text-anchor="middle" fill="#ebd07a" font-family="Georgia, serif" font-size="24" letter-spacing="2">TAILORED LEG LINE</text>
+  <text x="400" y="860" text-anchor="middle" fill="#9e968a" font-family="sans-serif" font-size="18" letter-spacing="2">COMFORT WAISTBAND &amp; CLEAN DRAPE</text>
+</svg>
