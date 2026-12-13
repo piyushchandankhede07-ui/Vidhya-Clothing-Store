@@ -4,7 +4,7 @@ export type PriceRangeId = "all" | "under-800" | "800-1199" | "1200-plus";
 export type SortOptionId = "newest" | "price-asc" | "price-desc";
 export type GenderFilterId = "all" | Gender;
 
-export interface PriceRangeOption {
+interface PriceRangeOption {
   id: PriceRangeId;
   label: string;
   matches: (price: number) => boolean;
@@ -58,11 +58,156 @@ export function getAvailableSizes(products: Product[]): string[] {
   return ["All", ...sorted, ...extras];
 }
 
+function matchesGenderToken(gender: Gender, token: string): boolean {
+  if (gender.startsWith(token)) {
+    return true;
+  }
+  if (gender === "men" && (token === "mens" || token === "men's")) {
+    return true;
+  }
+  if (gender === "women" && (token === "womens" || token === "women's")) {
+    return true;
+  }
+  return false;
+}
+
+export function matchesProductQuery(product: Product, rawQuery: string): boolean {
+  const normalizedQuery = rawQuery.trim().toLowerCase();
+  if (!normalizedQuery) {
+    return true;
+  }
+
+  const tokens = normalizedQuery.split(/\s+/).filter(Boolean);
+  const searchableFields = [
+    product.name,
+    product.category,
+    product.description,
+    product.fabric,
+    ...product.colors.map((color) => color.name),
+  ]
+    .join(" ")
+    .toLowerCase();
+
+  return tokens.every(
+    (token) =>
+      searchableFields.includes(token) ||
+      matchesGenderToken(product.gender, token)
+  );
+}
+
+interface SearchParamReader {
+  get(name: string): string | null;
+}
+
+export function parseCatalogFilters(
+  searchParams: SearchParamReader,
+  products: Product[],
+  options: { showGenderFilter?: boolean; fallbackQuery?: string } = {}
+): CatalogFilterState {
+  const { showGenderFilter = false, fallbackQuery = "" } = options;
+
+  const rawQuery = searchParams.get("q");
+  const query = rawQuery !== null ? rawQuery : fallbackQuery;
+
+  const rawGender = searchParams.get("gender");
+  const gender: GenderFilterId =
+    showGenderFilter && (rawGender === "men" || rawGender === "women")
+      ? rawGender
+      : "all";
+
+  const genderScoped =
+    showGenderFilter && gender !== "all"
+      ? products.filter((item) => item.gender === gender)
+      : products;
+
+  const availableCategories = getAvailableCategories(genderScoped);
+  const rawCategory = searchParams.get("category");
+  const category =
+    rawCategory && availableCategories.includes(rawCategory)
+      ? rawCategory
+      : DEFAULT_CATALOG_FILTERS.category;
+
+  const rawPrice = searchParams.get("price");
+  const priceRange: PriceRangeId = PRICE_RANGE_OPTIONS.some(
+    (option) => option.id === rawPrice
+  )
+    ? (rawPrice as PriceRangeId)
+    : DEFAULT_CATALOG_FILTERS.priceRange;
+
+  const availableSizes = getAvailableSizes(genderScoped);
+  const rawSize = searchParams.get("size");
+  const size =
+    rawSize && availableSizes.includes(rawSize)
+      ? rawSize
+      : DEFAULT_CATALOG_FILTERS.size;
+
+  const rawSort = searchParams.get("sort");
+  const sortBy: SortOptionId = SORT_OPTIONS.some(
+    (option) => option.id === rawSort
+  )
+    ? (rawSort as SortOptionId)
+    : DEFAULT_CATALOG_FILTERS.sortBy;
+
+  return {
+    query,
+    gender,
+    category,
+    priceRange,
+    size,
+    sortBy,
+  };
+}
+
+export function buildCatalogSearchParams(
+  filters: CatalogFilterState,
+  options: { showGenderFilter?: boolean } = {}
+): URLSearchParams {
+  const params = new URLSearchParams();
+  const trimmedQuery = filters.query.trim();
+
+  if (trimmedQuery) {
+    params.set("q", trimmedQuery);
+  }
+
+  if (options.showGenderFilter && filters.gender !== "all") {
+    params.set("gender", filters.gender);
+  }
+
+  if (filters.category !== DEFAULT_CATALOG_FILTERS.category) {
+    params.set("category", filters.category);
+  }
+
+  if (filters.priceRange !== DEFAULT_CATALOG_FILTERS.priceRange) {
+    params.set("price", filters.priceRange);
+  }
+
+  if (filters.size !== DEFAULT_CATALOG_FILTERS.size) {
+    params.set("size", filters.size);
+  }
+
+  if (filters.sortBy !== DEFAULT_CATALOG_FILTERS.sortBy) {
+    params.set("sort", filters.sortBy);
+  }
+
+  return params;
+}
+
+function compareByNewest(a: Product, b: Product): number {
+  const newA = a.isNewArrival ? 1 : 0;
+  const newB = b.isNewArrival ? 1 : 0;
+  if (newB !== newA) {
+    return newB - newA;
+  }
+  if (b.releaseOrder !== a.releaseOrder) {
+    return b.releaseOrder - a.releaseOrder;
+  }
+  return a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
+}
+
 export function filterAndSortProducts(
   products: Product[],
   filters: CatalogFilterState
 ): Product[] {
-  const normalizedQuery = filters.query.trim().toLowerCase();
   const priceMatcher =
     PRICE_RANGE_OPTIONS.find((option) => option.id === filters.priceRange)
       ?.matches ?? (() => true);
@@ -84,18 +229,8 @@ export function filterAndSortProducts(
       return false;
     }
 
-    if (normalizedQuery) {
-      const searchable = [
-        product.name,
-        product.category,
-        product.description,
-        product.gender,
-      ]
-        .join(" ")
-        .toLowerCase();
-      if (!searchable.includes(normalizedQuery)) {
-        return false;
-      }
+    if (!matchesProductQuery(product, filters.query)) {
+      return false;
     }
 
     return true;
@@ -103,16 +238,19 @@ export function filterAndSortProducts(
 
   return [...filtered].sort((a, b) => {
     if (filters.sortBy === "price-asc") {
-      return a.price - b.price;
+      if (a.price !== b.price) {
+        return a.price - b.price;
+      }
+      return compareByNewest(a, b);
     }
+
     if (filters.sortBy === "price-desc") {
-      return b.price - a.price;
+      if (a.price !== b.price) {
+        return b.price - a.price;
+      }
+      return compareByNewest(a, b);
     }
-    const newA = a.isNewArrival ? 1 : 0;
-    const newB = b.isNewArrival ? 1 : 0;
-    if (newB !== newA) {
-      return newB - newA;
-    }
-    return b.releaseOrder - a.releaseOrder;
+
+    return compareByNewest(a, b);
   });
 }

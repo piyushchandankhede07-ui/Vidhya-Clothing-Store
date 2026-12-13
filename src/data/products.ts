@@ -470,15 +470,23 @@ export function getFeaturedProducts(): Product[] {
 
 export function getRelatedProducts(product: Product, limit = 3): Product[] {
   const candidates = PRODUCTS.filter((item) => item.id !== product.id);
-  const sameCategory = candidates.filter(
-    (item) => item.category === product.category
+  const sameGenderAndCategory = candidates.filter(
+    (item) => item.gender === product.gender && item.category === product.category
   );
   const sameGender = candidates.filter(
-    (item) => item.category !== product.category && item.gender === product.gender
+    (item) => item.gender === product.gender && item.category !== product.category
+  );
+  const sameCategoryCrossGender = candidates.filter(
+    (item) => item.gender !== product.gender && item.category === product.category
   );
   const others = candidates.filter(
-    (item) => item.category !== product.category && item.gender !== product.gender
+    (item) => item.gender !== product.gender && item.category !== product.category
   );
 
-  return [...sameCategory, ...sameGender, ...others].slice(0, limit);
+  return [
+    ...sameGenderAndCategory,
+    ...sameGender,
+    ...sameCategoryCrossGender,
+    ...others,
+  ].slice(0, limit);
 }

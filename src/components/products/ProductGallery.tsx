@@ -61,7 +61,7 @@ export function ProductGallery({
               type="button"
               onClick={handlePrevious}
               aria-label="Previous product image"
-              className="absolute left-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full border border-ivory/20 bg-charcoal/80 text-ivory opacity-90 backdrop-blur-sm transition hover:border-gold hover:text-gold-light focus-visible:opacity-100 md:opacity-0 md:group-hover:opacity-100"
+              className="absolute left-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full border border-ivory/25 bg-charcoal/85 text-ivory opacity-90 backdrop-blur-sm transition hover:border-gold hover:bg-charcoal hover:opacity-100 hover:text-gold-light focus-visible:opacity-100"
             >
               <span aria-hidden="true">&larr;</span>
             </button>
@@ -69,7 +69,7 @@ export function ProductGallery({
               type="button"
               onClick={handleNext}
               aria-label="Next product image"
-              className="absolute right-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full border border-ivory/20 bg-charcoal/80 text-ivory opacity-90 backdrop-blur-sm transition hover:border-gold hover:text-gold-light focus-visible:opacity-100 md:opacity-0 md:group-hover:opacity-100"
+              className="absolute right-3 top-1/2 grid h-10 w-10 -translate-y-1/2 place-items-center rounded-full border border-ivory/25 bg-charcoal/85 text-ivory opacity-90 backdrop-blur-sm transition hover:border-gold hover:bg-charcoal hover:opacity-100 hover:text-gold-light focus-visible:opacity-100"
             >
               <span aria-hidden="true">&rarr;</span>
             </button>
@@ -101,12 +101,15 @@ export function ProductGallery({
               >
                 <Image
                   src={image.src}
-                  alt={image.alt}
+                  alt=""
                   fill
                   sizes="(max-width: 640px) 30vw, 140px"
                   className="object-cover"
                 />
-                <span className="absolute inset-x-0 bottom-0 bg-charcoal/85 px-2 py-1 text-[0.65rem] font-medium text-ivory-secondary">
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-x-0 bottom-0 bg-charcoal/85 px-2 py-1 text-[0.65rem] font-medium text-ivory-secondary"
+                >
                   {image.label}
                 </span>
               </button>

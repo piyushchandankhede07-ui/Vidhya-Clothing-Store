@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { CollectionCatalog } from "@/components/products";
 import { Badge, Container } from "@/components/ui";
 import { PRODUCTS } from "@/data/products";
@@ -38,12 +39,18 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
       <section className="py-12 md:py-16">
         <Container>
-          <CollectionCatalog
-            products={PRODUCTS}
-            showGenderFilter
-            showSearchInput
-            initialQuery={initialQuery}
-          />
+          <Suspense
+            fallback={
+              <div className="h-96 animate-pulse rounded-2xl bg-surface" />
+            }
+          >
+            <CollectionCatalog
+              products={PRODUCTS}
+              showGenderFilter
+              showSearchInput
+              initialQuery={initialQuery}
+            />
+          </Suspense>
         </Container>
       </section>
     </>

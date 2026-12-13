@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { CollectionCatalog } from "@/components/products";
 import { Badge, ButtonLink, Container } from "@/components/ui";
 import { getProductsByGender } from "@/data/products";
@@ -40,7 +41,13 @@ export default function MenCollectionPage() {
 
       <section className="py-12 md:py-16">
         <Container>
-          <CollectionCatalog products={menProducts} />
+          <Suspense
+            fallback={
+              <div className="h-96 animate-pulse rounded-2xl bg-surface" />
+            }
+          >
+            <CollectionCatalog products={menProducts} />
+          </Suspense>
         </Container>
       </section>
     </>

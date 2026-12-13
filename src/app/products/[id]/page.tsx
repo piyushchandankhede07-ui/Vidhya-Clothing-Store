@@ -86,11 +86,12 @@ export default async function ProductDetailPage({
       <section className="py-12 md:py-16">
         <Container className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start lg:gap-12">
           <ProductGallery
+            key={product.id}
             images={product.images}
             productName={product.name}
             isNewArrival={product.isNewArrival}
           />
-          <ProductDetailsView product={product} />
+          <ProductDetailsView key={product.id} product={product} />
         </Container>
       </section>
 

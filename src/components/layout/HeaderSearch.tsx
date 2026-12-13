@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import { PRODUCTS } from "@/data/products";
+import { matchesProductQuery } from "@/lib/catalog";
 import { formatINR } from "@/lib/format";
 
 export function HeaderSearch() {
@@ -45,16 +46,10 @@ export function HeaderSearch() {
   }, []);
 
   const matchingProducts = useMemo(() => {
-    const trimmed = query.trim().toLowerCase();
-    if (!trimmed) {
+    if (!query.trim()) {
       return [];
     }
-    return PRODUCTS.filter(
-      (product) =>
-        product.name.toLowerCase().includes(trimmed) ||
-        product.category.toLowerCase().includes(trimmed) ||
-        product.gender.toLowerCase().includes(trimmed)
-    );
+    return PRODUCTS.filter((product) => matchesProductQuery(product, query));
   }, [query]);
 
   const previewResults = matchingProducts.slice(0, 5);
